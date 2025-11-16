@@ -75,14 +75,14 @@ network = "Mainnet"
 peerset_initial_target_size = 25
 
 [rpc]
-cookie_dir = "/data/zebra"
+cookie_dir = "~/zebra/data"
 indexer_listen_addr = '[::]:8230'
 debug_force_finished_sync = false
 enable_cookie_auth = true
 parallel_cpu_threads = 0
 
 [state]
-cache_dir = "/data/zebra"
+cache_dir = "~/zebra/data"
 delete_old_database = true
 ephemeral = false
 should_backup_non_finalized_state = true
